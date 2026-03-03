@@ -1,0 +1,42 @@
+
+body {
+    margin: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    padding: 20px;
+}
+
+.scroll-container {
+    height: 70vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.scroll-content {
+    position: absolute;
+    width: 100%;
+    animation: scrollUp 40s linear infinite;
+}
+
+.comment {
+    margin: 20px auto;
+    width: 60%;
+    padding: 15px;
+    background: #222;
+    border-radius: 10px;
+}
+
+.username {
+    color: #00ffcc;
+    font-weight: bold;
+}
+
+@keyframes scrollUp {
+    0% { bottom: -100%; }
+    100% { bottom: 100%; }
+}
